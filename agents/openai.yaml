@@ -1,0 +1,4 @@
+interface:
+  display_name: "hater"
+  short_description: "以十倍高手的眼光寻找拒收依据，改进交付并用事实复验"
+  default_prompt: "请用 $hater 验收并优化当前成果。"
